@@ -1,5 +1,11 @@
 # Dawn Patrol — Ring Runner
 
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/zhangfu172-bit/dawn-patrol-flight/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/zhangfu172-bit/dawn-patrol-flight/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+
+Entered in [Make the best flight game](https://make.fun/bounty/best-flight-game-20261220-1200) on make.fun.
+
 An original arcade flight game: a dawn patrol over a waking archipelago.
 Thread twelve glowing rings in order — the next one burns gold — over islands,
 sea glints and morning cloud, in chase view or from a lit cockpit.
